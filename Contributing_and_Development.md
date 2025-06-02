@@ -3,15 +3,18 @@
 
 1. **Fork the repository**  
 2. **Create a feature branch**  
-   ```bash
-   git checkout -b feature/your_feature
-````
+
+```bash
+  git checkout -b feature/your_feature
+```
 
 3. **Implement changes**
 
    * Add or fix primitives/pseudo-code as needed.
    * Add unit tests for any new functionality.
+
 4. **Run tests** in all supported languages.
+
 5. **Commit & push**, then open a pull request.
 
 ---
