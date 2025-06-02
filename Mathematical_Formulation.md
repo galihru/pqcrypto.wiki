@@ -70,3 +70,7 @@ function pow_T(P, k):
       k    ← k >> 1
       s    ← s + 1
    return result
+
+---
+
+[Back to Home](Home) | [Footer](Footer)
