@@ -51,3 +51,5 @@ Include in your `pom.xml`:
 ```
 
 ---
+
+[Back to Home](Home) | [Footer](Footer)
