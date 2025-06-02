@@ -12,3 +12,6 @@
 | `decryptAll(jsonPayload) → byte[]`                                                                           | Read an entire JSON ciphertext payload (array of blocks) and return concatenated plaintext bytes.           |
 
 ---
+
+- [Back to Home](Home)  
+- [Footer](Footer)
