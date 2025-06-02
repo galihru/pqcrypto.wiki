@@ -203,3 +203,5 @@ String plaintext = new String(plaintextBytes, StandardCharsets.UTF_8);
 ```
 
 ---
+
+[Back to Home](Home) | [Footer](Footer)
