@@ -13,5 +13,4 @@
 
 ---
 
-- [Back to Home](Home)  
-- [Footer](Footer)
+[Back to Home](Home) | [Footer](Footer)
