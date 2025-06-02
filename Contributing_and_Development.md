@@ -34,3 +34,6 @@
 * Maintain consistency in mathematical notation across languages.
 
 ---
+
+- [Back to Home](Home)  
+- [Footer](Footer)
