@@ -23,6 +23,4 @@ LAI is a promising post-quantum cryptosystem based on isogenies of elliptic curv
 
 ---
 
-_Right-aligned links_:  
-- [Back to Home](Home)  
-- [Footer](Footer)
+[Back to Home](Home) | [Footer](Footer)
