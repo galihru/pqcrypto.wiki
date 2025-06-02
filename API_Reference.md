@@ -2,7 +2,7 @@
 
 | Function                                                                                                     | Description                                                                                                  |
 | ------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
-| `H(x: BigInt, y: BigInt, s: BigInt, p: BigInt) → BigInt`                                                     | SHA-256(x $$\| y \| s) mod p.$$                                                                                 |
+| `H(x: BigInt, y: BigInt, s: BigInt, p: BigInt) → BigInt`                                                     | SHA-256 $$(x \| y \| s) mod p.$$                                                                                 |
 | `sqrt_mod(a: BigInt, p: BigInt) → BigInt or null`                                                            | Compute $$\(\sqrt{a} \bmod p\)$$. Returns `null` if no root exists.                                              |
 | `T(point: (BigInt, BigInt), s: BigInt, a: BigInt, p: BigInt) → (BigInt, BigInt)`                             | One LAI transform step.                                                                                      |
 | `pow_T(P: (BigInt, BigInt), startS: BigInt, exp: BigInt, a: BigInt, p: BigInt) → (BigInt, BigInt)`            | Compute $$\(T^{\exp}(P)\)$$ by exponentiation by squaring.                                                       |
