@@ -39,13 +39,6 @@
     <img src="https://img.shields.io/nuget/dt/PQCrypto.Lai.svg" alt="NuGet downloads"/>
   </a>
 
-  <!-- Maven Central -->
-  <a href="https://search.maven.org/artifact/com.pelajaran.pqcrypto/laicrypto">
-    <img src="https://img.shields.io/maven-central/v/com.pelajaran.pqcrypto/laicrypto.svg" alt="Maven Central version"/>
-  </a>
-  <a href="https://search.maven.org/artifact/com.pelajaran.pqcrypto/laicrypto">
-    <img src="https://img.shields.io/maven-central/dt/com.pelajaran.pqcrypto/laicrypto.svg" alt="Maven Central downloads"/>
-  </a>
 </p>
 
 A multi-language reference implementation of the Lemniscate-AGM Isogeny (LAI) encryption scheme.  
